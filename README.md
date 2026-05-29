@@ -162,7 +162,7 @@ Example:
 Notes:
 
 * `model_config` refers to the config block name you added (for example, `llm.your_model`)
-* For more information, see the [OpenHands SWE-Bench](https://github.com/OpenHands/OpenHands/tree/main/evaluation/benchmarks/swe_bench) instructions
+* For more information, see the [OpenHands SWE-Bench](https://github.com/OpenHands/benchmarks/tree/main/benchmarks/swebench) instructions
 
 ---
 
