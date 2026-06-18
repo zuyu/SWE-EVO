@@ -87,7 +87,7 @@ bashlex = "^0.18"
 
 # Explicitly pinned packages for latest versions
 pypdf = "^6.0.0"
-pillow = "^11.3.0"
+pillow = ">=11.3,<13.0"
 starlette = "^0.48.0"
 urllib3 = "^2.5.0"
 requests = "^2.32.5"
@@ -123,7 +123,7 @@ mypy = "1.17.0"
 pre-commit = "4.2.0"
 build = "*"
 types-setuptools = "*"
-pytest = "^8.4.0"
+pytest = ">=8.4,<10.0"
 
 [tool.poetry.group.test]
 optional = true
@@ -171,7 +171,7 @@ browsergym-miniwob = "0.13.3"
 browsergym-visualwebarena = "0.13.3"
 boto3-stubs = { extras = [ "s3" ], version = "^1.37.19" }
 # transitive dependency, pinned here to avoid conflicts
-pyarrow = "21.0.0"
+pyarrow = "24.0.0"
 datasets = "*"
 joblib = "*"
 swebench = { git = "https://github.com/ryanhoangt/SWE-bench.git", rev = "fix-modal-patch-eval" }
